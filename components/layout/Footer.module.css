@@ -1,0 +1,75 @@
+.footer {
+    padding: 5rem 0 3rem;
+    background: white;
+    /* Slight contrast from body */
+    text-align: center;
+}
+
+.footerContent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.25rem;
+}
+
+.logoIcon {
+    color: var(--primary);
+    background: #FFF0F3;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    font-family: monospace;
+}
+
+.tagline {
+    max-width: 500px;
+    color: var(--secondary);
+    opacity: 0.7;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.socials {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.iconButton {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--secondary);
+    font-family: monospace;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.iconButton:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+    background: #FFF0F3;
+}
+
+.copyright {
+    margin-top: 2rem;
+    font-size: 0.8rem;
+    color: var(--secondary);
+    opacity: 0.5;
+}
